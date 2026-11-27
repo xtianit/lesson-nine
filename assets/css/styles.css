@@ -6,4 +6,20 @@
 .header{
     background-color: black;
     color: white;
+    /* border-style: solid;
+    border-color: red;
+    border-width: 5px; */
+
+    /* Shorthand property */
+    /* border: 5px solid red; */
+    /* border-style:solid dotted dashed;
+    border-width: 5px 10px 15px;
+    border-color: red green blue; */
+    border-bottom: 10px solid skyblue;
+
+}
+.main-container .hero div h1{
+    /* border: 20px solid skyblue; */
+    /* border-left: 80px solid skyblue; */
+    border-bottom: 10px solid skyblue;
 }
